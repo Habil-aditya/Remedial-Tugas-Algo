@@ -162,7 +162,7 @@ Dokumentasi sumber tidak menjelaskan dampak khusus penggunaan operator `LIKE` da
 Operator LIKE digunakan di dalam klausa WHERE untuk mencocokkan data dengan pola. Karakter % dapat mewakili nol atau lebih karakter, sedangkan _ mewakili satu karakter. Wildcard dapat digabungkan untuk membentuk pola pencarian yang lebih spesifik.
 
 ## Spesifications
-Tak ada spesifikasi khusus yang di berikan oleh sumber
+Tidak ada spesifikasi khusus yang di berikan oleh sumber
 
 ## Compability
 
