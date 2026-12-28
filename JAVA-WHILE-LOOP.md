@@ -2,7 +2,7 @@
 date: 2026-12-24T09:00:00+07:00
 title: "JAVA WHILE LOOP"
 group: "JAVA"
-sorts: 1
+sorts: 16
 terms: "programing, JAVA, JAVA WHILE LOOP"
 owner: Habil Aditya Darmawan
 description: "penjelasan dokumentasi mengemai java while loop"
