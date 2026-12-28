@@ -2,7 +2,7 @@
 date: 2026-12-27
 title: "CSS TEXT"
 group: "CSS"
-sorts: 10
+sorts: 18
 terms: "programing, CSS, CSS TEXT"
 owner: Habil Aditya Darmawan
 description: "Dokumentasi mengenai pengaturan dan pemformatan teks menggunakan CSS"
