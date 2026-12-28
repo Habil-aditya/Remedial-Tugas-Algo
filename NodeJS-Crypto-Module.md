@@ -2,7 +2,7 @@
 date: 2026-12-28
 title: "CRYPTO MODULE"
 group: "NODE.JS"
-sorts: 10
+sorts: 30
 terms: "programing, NODE.JS, Crypto module"
 owner: Habil Aditya Darmawan
 description: "Dokumentasi mengenai NODE.JS Crypto module"
