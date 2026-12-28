@@ -2,7 +2,7 @@
 date: 2026-12-28
 title: "TIMERS MODULE"
 group: "NODE.JS"
-sorts: 11
+sorts: 31
 terms: "programing, NODE.JS, Timers module"
 owner: Habil Aditya Darmawan
 description: "Dokumentasi mengenai NODE.JS Timers module"
