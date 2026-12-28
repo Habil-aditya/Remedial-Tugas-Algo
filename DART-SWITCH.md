@@ -2,7 +2,7 @@
 date: 2026-12-27
 title: "DART SWITCH"
 group: "DART"
-sorts: 11
+sorts: 27
 terms: "programing, DART, DART Switch"
 owner: Habil Aditya Darmawan
 description: "dokumentasi penjelasan Switch dalam DART"
