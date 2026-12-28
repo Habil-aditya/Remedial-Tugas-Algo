@@ -2,7 +2,7 @@
 date: 2026-12-27
 title: "SQL WILDCARDS"
 group: "SQL"
-sorts: 23
+sorts: 22
 terms: "programing, SQL, SQL WILDCARDS"
 owner: Habil Aditya Darmawan
 description: "Dokumentasi mengenai penjelasan SQL WILDCARDS dalam SQL"
