@@ -2,7 +2,7 @@
 date: 2026-12-27
 title: "SQL LIKE"
 group: "SQL"
-sorts: 10
+sorts: 21
 terms: "programing, SQL, SQL LIKE"
 owner: Habil Aditya Darmawan
 description: "Dokumentasi mengenai penjelasan SQL LIKE dalam SQL"
