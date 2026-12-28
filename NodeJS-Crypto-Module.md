@@ -9,9 +9,6 @@ description: "Dokumentasi mengenai NODE.JS Crypto module"
 ---
 
 ## General
-
-### Crypto Module
-
 Modul `crypto` menyediakan fungsi kriptografi dan dibangun di atas library OpenSSL. Pemakaiannya diawali dengan `require('crypto')`.
  
 - **Hash** mengubah data menjadi rangkaian karakter dengan panjang tetap dan bersifat satu arah. Algoritma yang disarankan antara lain SHA-256 dan SHA-512. MD5 dan SHA-1 sudah dianggap lemah.
