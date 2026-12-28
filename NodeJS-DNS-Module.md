@@ -2,7 +2,7 @@
 date: 2026-12-28
 title: "DNS MODULE"
 group: "NODE.JS"
-sorts: 12
+sorts: 32
 terms: "programing, NODE.JS, DNS module"
 owner: Habil Aditya Darmawan
 description: "Dokumentasi mengenai NODE.JS DNS module"
